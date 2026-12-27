@@ -1,6 +1,6 @@
 Hey there 👋 I'm Zeynep
 
-AI researcher specializing in natural language processing, computer vision, and bioinformatics. \
+AI researcher specializing in bioinformatics and natural language processing. \
 My work is driven by a passion for interdisciplinary innovation, particularly at the convergence of biology and AI. \
 🎓 Student @ Ankara University - Artificial Intelligence and Data Engineering
 
@@ -8,9 +8,9 @@ My work is driven by a passion for interdisciplinary innovation, particularly at
 
 ## 🎯 Skills
 
+![BIO](https://img.shields.io/badge/BIO-Bioinformatics-green)
 ![NLP](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-yellow)
 ![CV](https://img.shields.io/badge/CV-Computer%20Vision-orange)
-![BIO](https://img.shields.io/badge/BIO-Bioinformatics-green)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)
 ![PyTorch](https://img.shields.io/badge/PyTorch-ee4c2c?logo=pytorch&logoColor=white)
